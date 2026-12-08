@@ -1,7 +1,7 @@
 # Citadel — Non-Root Agent Sandbox & PII Guard
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
-![Stack](https://img.shields.io/badge/Stack-Python%20%7C%20FastAPI%20%7C%20PostgreSQL%20%7C%20Vue%203-0f172a)
+![Stack](https://img.shields.io/badge/Stack-Java%20%7C%20Spring%20Boot%20%7C%20PostgreSQL%20%7C%20Vue%203-0f172a)
 
 **Citadel** é um ambiente de **Sandbox Non-Root (`UID 1000`)** e camada de proteção contra **Prompt Injection** para agentes de IA corporativos. Ele aplica **allowlist estrita de ferramentas**, **mascaramento automático de PII** (como CPF e dados sensíveis) e trilha de auditoria completa antes que qualquer payload chegue ao modelo ou saia para o usuário.
 
@@ -22,7 +22,7 @@
 User Prompt / Agent Tool Call
        │
        ▼
-Citadel Guard (FastAPI)
+Citadel Guard (Spring Boot)
   ├── 1. Prompt Injection Classifier
   ├── 2. PII Redactor (LGPD / CPF Masking)
   └── 3. Non-Root Tool Allowlist (UID 1000)
